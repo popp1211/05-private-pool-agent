@@ -1,0 +1,34 @@
+{
+  "pool_name": "企业服务私域客户池",
+  "period": "2026-12",
+  "leads": [
+    {
+      "id": "L001",
+      "name": "示例客户A",
+      "stage": "已互动",
+      "interactions": 3,
+      "intent_score": 72,
+      "last_touch_days": 4
+    },
+    {
+      "id": "L002",
+      "name": "示例客户B",
+      "stage": "需求明确",
+      "interactions": 6,
+      "intent_score": 88,
+      "last_touch_days": 2
+    },
+    {
+      "id": "L003",
+      "name": "示例客户C",
+      "stage": "新入池",
+      "interactions": 0,
+      "intent_score": 35,
+      "last_touch_days": 12
+    }
+  ],
+  "touch_policy": {
+    "max_days_silent": 7,
+    "weekly_capacity": 10
+  }
+}
